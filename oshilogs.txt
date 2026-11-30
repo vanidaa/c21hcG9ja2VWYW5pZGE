@@ -12,7 +12,86 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Vanida =====
-[1]Vanida      |13:00:32 | 29-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Vanida      |14:59:08 | 30-11-2026| login OK @wvanidaa | score=3650 rank=2166
+[1]Vanida      |14:59:08 | 30-11-2026| serverTime=2026-11-30T14:59:08.000Z local=2026-11-30T14:59:08.445Z
+--> [1]Vanida menjalankan: Claim Daily
+[1]Vanida      |14:59:11 | 30-11-2026| daily: OK +10 poin score=3660
+--> [1]Vanida menjalankan: Auto All Tasks (16 pending)
+[1]Vanida      |14:59:15 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127416605193112063
+[1]Vanida      |14:59:15 | 30-11-2026| delay 10s...
+[1]Vanida      |14:59:27 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127416909589101900
+[1]Vanida      |14:59:27 | 30-11-2026| delay 10s...
+[1]Vanida      |14:59:40 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127416800278618161
+[1]Vanida      |14:59:40 | 30-11-2026| delay 10s...
+[1]Vanida      |14:59:52 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417068292235118
+[1]Vanida      |14:59:52 | 30-11-2026| delay 10s...
+[1]Vanida      |15:00:04 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127416929388337192
+[1]Vanida      |15:00:04 | 30-11-2026| delay 10s...
+[1]Vanida      |15:00:18 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417123276361985
+[1]Vanida      |15:00:18 | 30-11-2026| delay 10s...
+[1]Vanida      |15:00:31 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417131152761085
+[1]Vanida      |15:00:31 | 30-11-2026| delay 10s...
+[1]Vanida      |15:00:46 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417206947255349
+[1]Vanida      |15:00:46 | 30-11-2026| delay 10s...
+[1]Vanida      |15:00:59 | 30-11-2026| [9/16] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417238325534965
+[1]Vanida      |15:00:59 | 30-11-2026| delay 10s...
+[1]Vanida      |15:01:12 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417149752536482
+[1]Vanida      |15:01:12 | 30-11-2026| delay 10s...
+[1]Vanida      |15:01:25 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417099107469296
+[1]Vanida      |15:01:25 | 30-11-2026| delay 10s...
+[1]Vanida      |15:01:39 | 30-11-2026| [12/16] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417332099853314
+[1]Vanida      |15:01:39 | 30-11-2026| delay 10s...
+[1]Vanida      |15:01:53 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417456818954906
+[1]Vanida      |15:01:53 | 30-11-2026| delay 10s...
+[1]Vanida      |15:02:05 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417341222107753
+[1]Vanida      |15:02:05 | 30-11-2026| delay 10s...
+[1]Vanida      |15:02:19 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/wvanidaa/status/2127417556115676998
+[1]Vanida      |15:02:19 | 30-11-2026| delay 10s...
+[1]Vanida      |15:02:31 | 30-11-2026| [16/16] 87e50581 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/wvanidaa/status/2127417707341687759
+[1]Vanida      |15:02:31 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Vanida      |15:02:36 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/wvanidaa/status/2127417513411605300
+--> [1]Vanida menjalankan: Watch Anime
+[1]Vanida      |15:02:36 | 30-11-2026| watch: semua video sudah completed
+--> [1]Vanida menjalankan: Read Article
+[1]Vanida      |15:02:37 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Vanida      |15:02:39 | 30-11-2026| mint eligibility: {"userId":"1780783484325502976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wvanidaa","status":"submitted","revision":"98117cd1-90a3-4df7-98f8-83c67bdec823"
+[1]Vanida      |15:02:39 | 30-11-2026| news: semua artikel sudah dibaca
+--> [1]Vanida menjalankan: Quiz Anime
+--> [1]Vanida menjalankan: Music Missions (realtime, bisa lama!)
+[1]Vanida      |15:02:41 | 30-11-2026| music: kedua misi sudah tercapai, stop
+[1]Vanida      |15:02:42 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Vanida      |15:02:42 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Vanida      |15:02:42 | 30-11-2026| mission anime-completed-3: sudah diklaim
+--> [1]Vanida menjalankan: Claim Missions
+[1]Vanida      |15:02:42 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Vanida      |15:02:42 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Vanida      |15:02:42 | 30-11-2026| mission anime-completed-3: sudah diklaim
+--> [1]Vanida menjalankan: Check Eligibility
+
+--- eligibility [1]Vanida ---
+  @wvanidaa | score=3650 rank=2166
+  tasks    [####----------------] 4/20
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 35/35
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Vanida menjalankan: Read Manga
+[1]Vanida      |15:02:50 | 30-11-2026| manga: 0/13 chapter belum completed
+--> [1]Vanida menjalankan: Get Gift
+[1]Vanida      |15:02:53 | 30-11-2026| gift: 3/12 belum diterima
+[1]Vanida      |15:02:54 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanida      |15:02:56 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanida      |15:02:59 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Vanida menjalankan: Setup Profile
+[1]Vanida      |15:03:02 | 30-11-2026| profile: bio="https://x.com/wvanidaa" fav=yuki rewardAt=1791689977
+[1]Vanida      |15:03:02 | 30-11-2026| profile: bonus sudah diklaim, skip
+--> [1]Vanida menjalankan: Bind Wallet
+[1]Vanida      |15:03:03 | 30-11-2026| wallet: sudah terikat 7WbA2siqdo... (solana)
 
 == RINGKASAN ==
-- Vanida: daily=- | tasks OK 0/0
+- Vanida: daily=claimed | tasks OK 16/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
