@@ -12,32 +12,32 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Vanida =====
-[1]Vanida      |15:09:41 | 16-12-2026| login OK @wvanidaa | score=4620 rank=1032
-[1]Vanida      |15:09:41 | 16-12-2026| serverTime=2026-12-16T15:09:41.000Z local=2026-12-16T15:09:41.298Z
+[1]Vanida      |10:49:54 | 17-12-2026| login OK @wvanidaa | score=4630 rank=1029
+[1]Vanida      |10:49:54 | 17-12-2026| serverTime=2026-12-17T10:49:54.000Z local=2026-12-17T10:49:54.842Z
 --> [1]Vanida menjalankan: Claim Daily
-[1]Vanida      |15:09:42 | 16-12-2026| daily: OK +10 poin score=4630
+[1]Vanida      |10:49:56 | 17-12-2026| daily: sudah klaim (already=true) score=4630
 --> [1]Vanida menjalankan: Auto All Tasks (0 pending)
-[1]Vanida      |15:09:42 | 16-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Vanida      |10:49:56 | 17-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
 --> [1]Vanida menjalankan: Watch Anime
-[1]Vanida      |15:09:42 | 16-12-2026| watch: semua video sudah completed
+[1]Vanida      |10:49:56 | 17-12-2026| watch: semua video sudah completed
 --> [1]Vanida menjalankan: Read Article
-[1]Vanida      |15:09:44 | 16-12-2026| news: 38/38 artikel selesai dibaca
-[1]Vanida      |15:09:44 | 16-12-2026| mint eligibility: {"userId":"1780783484325502976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wvanidaa","status":"submitted","revision":"98117cd1-90a3-4df7-98f8-83c67bdec823"
-[1]Vanida      |15:09:44 | 16-12-2026| news: semua artikel sudah dibaca
+[1]Vanida      |10:49:57 | 17-12-2026| news: 38/38 artikel selesai dibaca
+[1]Vanida      |10:49:57 | 17-12-2026| mint eligibility: {"userId":"1780783484325502976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wvanidaa","status":"submitted","revision":"98117cd1-90a3-4df7-98f8-83c67bdec823"
+[1]Vanida      |10:49:57 | 17-12-2026| news: semua artikel sudah dibaca
 --> [1]Vanida menjalankan: Quiz Anime
 --> [1]Vanida menjalankan: Music Missions (realtime, bisa lama!)
-[1]Vanida      |15:09:45 | 16-12-2026| music: kedua misi sudah tercapai, stop
-[1]Vanida      |15:09:46 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Vanida      |15:09:46 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Vanida      |15:09:46 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Vanida      |10:49:58 | 17-12-2026| music: kedua misi sudah tercapai, stop
+[1]Vanida      |10:49:58 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Vanida      |10:49:58 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Vanida      |10:49:58 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Vanida menjalankan: Claim Missions
-[1]Vanida      |15:09:46 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Vanida      |15:09:46 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Vanida      |15:09:46 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Vanida      |10:49:59 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Vanida      |10:49:59 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Vanida      |10:49:59 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Vanida menjalankan: Check Eligibility
 
 --- eligibility [1]Vanida ---
-  @wvanidaa | score=4620 rank=1032
+  @wvanidaa | score=4630 rank=1029
   tasks    [####################] 2/2
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -49,17 +49,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Vanida menjalankan: Read Manga
-[1]Vanida      |15:09:48 | 16-12-2026| manga: 0/13 chapter belum completed
+[1]Vanida      |10:50:00 | 17-12-2026| manga: 0/13 chapter belum completed
 --> [1]Vanida menjalankan: Get Gift
-[1]Vanida      |15:09:49 | 16-12-2026| gift: 3/12 belum diterima
-[1]Vanida      |15:09:50 | 16-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Vanida      |15:09:52 | 16-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Vanida      |15:09:54 | 16-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanida      |10:50:02 | 17-12-2026| gift: 3/12 belum diterima
+[1]Vanida      |10:50:03 | 17-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanida      |10:50:05 | 17-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanida      |10:50:07 | 17-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Vanida menjalankan: Setup Profile
-[1]Vanida      |15:09:57 | 16-12-2026| profile: bio="https://x.com/wvanidaa" fav=yuki rewardAt=1791689977
-[1]Vanida      |15:09:57 | 16-12-2026| profile: bonus sudah diklaim, skip
+[1]Vanida      |10:50:10 | 17-12-2026| profile: bio="https://x.com/wvanidaa" fav=yuki rewardAt=1791689977
+[1]Vanida      |10:50:10 | 17-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Vanida menjalankan: Bind Wallet
-[1]Vanida      |15:09:57 | 16-12-2026| wallet: sudah terikat 7WbA2siqdo... (solana)
+[1]Vanida      |10:50:10 | 17-12-2026| wallet: sudah terikat 7WbA2siqdo... (solana)
 
 == RINGKASAN ==
-- Vanida: daily=claimed | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Vanida: daily=already | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
